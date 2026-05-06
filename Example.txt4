@@ -1,0 +1,8 @@
+ if a path was included, verify 
+that the path is correct and try again.
+At line:1 char:1
++ get init
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (get:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
